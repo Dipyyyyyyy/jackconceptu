@@ -1,0 +1,12 @@
+# requirements.txt
+# Bibimge - Binance Image Generator AI Agent
+# Install with: pip install -r requirements.txt
+
+# Replicate API client - for SDXL image generation
+replicate>=0.25.0
+
+# HTTP requests (used as fallback for URL handling)
+requests>=2.31.0
+
+# python-dotenv - load .env file for API keys (optional but recommended)
+python-dotenv>=1.0.0

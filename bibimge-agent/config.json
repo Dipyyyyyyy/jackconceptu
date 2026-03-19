@@ -1,0 +1,30 @@
+{
+  "agent_name": "Bibimge",
+  "version": "1.0.0",
+  "description": "Binance Image Generator AI Agent",
+
+  "binance_style": {
+    "colors": "black and yellow color scheme #F3BA2F",
+    "logo": "Binance logo clearly visible",
+    "environment": "crypto futuristic environment",
+    "elements": "blockchain elements, Web3 digital atmosphere, trading charts",
+    "quality": "ultra detailed, cinematic lighting, 4K, 16:9 aspect ratio"
+  },
+
+  "image_generation": {
+    "primary_model": "stability-ai/sdxl",
+    "fallback_model": "bytedance/sdxl-lightning-4step",
+    "width": 1024,
+    "height": 576,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "save_locally": true,
+    "output_dir": "outputs"
+  },
+
+  "agent": {
+    "mode": "terminal",
+    "verbose": true,
+    "use_advanced_transformer": true
+  }
+}
